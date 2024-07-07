@@ -18,7 +18,8 @@ Masal Atölyesi, yapay zekanın büyülü dokunuşuyla kendi masallarınızı ol
 
 ## Ekran Görüntüleri
 
-![Giriş Yap](https://github.com/yesilyurtahmeteren/38-flutterBootCamp/assets/116821250/8a94aa53-9aa5-42cb-9e3a-aa7217495533)
+![Giriş Yap](https://github.com/yesilyurtahmeteren/38-flutterBootCamp/assets/116821250/8a94aa53-9aa5-42cb-9e3a-aa7217495533) ![Anasayfa](https://github.com/yesilyurtahmeteren/38-flutterBootCamp/assets/116821250/c14bfef6-50cd-4ad7-8883-32f5064f4eb9) ![Ayarlar](https://github.com/yesilyurtahmeteren/38-flutterBootCamp/assets/116821250/ce5fc1a7-0c48-49e7-946e-c2740aa5c596) ![Profil](https://github.com/yesilyurtahmeteren/38-flutterBootCamp/assets/116821250/107a399b-48f5-4650-b7a5-2ca716e92fab)
+
 
 
 
