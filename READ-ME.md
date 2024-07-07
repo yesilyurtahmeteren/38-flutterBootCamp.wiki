@@ -37,6 +37,9 @@ Masal Atölyesi, yapay zekanın büyülü dokunuşuyla kendi masallarınızı ol
 * Sprint Board Ekran Görüntüleri
 ![Masal Atölyesi _ Trello - Google Chrome 7 07 2024 22_07_05](https://github.com/yesilyurtahmeteren/38-flutterBootCamp/assets/116821250/488db378-64ab-414e-a1e4-a2e67e9b67f8)
 
+* **Sprint review:**
+Sprint Review toplantısında, uygulamanın mevcut tasarımının genel olarak başarılı olduğu ve kullanıcı akışının anlaşılır bulunduğu görüldü. Ancak, "Masal Oluştur" butonunun daha vurgulu olması ve farklı masal kategorilerine görsel olarak yönlendirme yapılması önerildi. Ek olarak, kullanıcıların oluşturdukları masalları kaydedebilmeleri ve daha sonra erişebilmeleri için bir profil sayfası oluşturulmasına karar verildi
+
 
 
 
