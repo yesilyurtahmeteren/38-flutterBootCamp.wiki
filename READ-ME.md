@@ -1,3 +1,15 @@
+## Takım İsmi
+Hayalperestler
+
+## Takım Üyeleri
+* **Scrum Master** : Ahmet Eren Yeşilyurt
+* Berivan Boz
+* Yusuf Puyan
+* Bengisu Demir
+
+
+
+
 ## Ürünün İsmi
 Masal Atölyesi
 ## Ürün Açıklaması
@@ -21,6 +33,13 @@ Masal Atölyesi, yapay zekanın büyülü dokunuşuyla kendi masallarınızı ol
 ## Tasarımlar
 
 ![Giriş Yap](https://github.com/yesilyurtahmeteren/38-flutterBootCamp/assets/116821250/8a94aa53-9aa5-42cb-9e3a-aa7217495533) ![Anasayfa](https://github.com/yesilyurtahmeteren/38-flutterBootCamp/assets/116821250/c14bfef6-50cd-4ad7-8883-32f5064f4eb9) ![Ayarlar](https://github.com/yesilyurtahmeteren/38-flutterBootCamp/assets/116821250/ce5fc1a7-0c48-49e7-946e-c2740aa5c596) ![Profil](https://github.com/yesilyurtahmeteren/38-flutterBootCamp/assets/116821250/107a399b-48f5-4650-b7a5-2ca716e92fab)
+
+* Sprint Board Ekran Görüntüleri
+![Masal Atölyesi _ Trello - Google Chrome 7 07 2024 22_07_05](https://github.com/yesilyurtahmeteren/38-flutterBootCamp/assets/116821250/488db378-64ab-414e-a1e4-a2e67e9b67f8)
+
+
+
+
 
 
 
