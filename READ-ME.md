@@ -1,4 +1,4 @@
-![](![Anasayfa](https://github.com/yesilyurtahmeteren/38-flutterBootCamp/assets/116821250/c14bfef6-50cd-4ad7-8883-32f5064f4eb9))## Ürünün İsmi
+## Ürünün İsmi
 Masal Atölyesi
 ## Ürün Açıklaması
 Masal Atölyesi, yapay zekanın büyülü dokunuşuyla kendi masallarınızı oluşturmanıza olanak tanıyan benzersiz bir uygulamadır. Artık hayal gücünüzün sınırlarını zorlayabilir, kendi özgün hikayelerinizi yazabilir ve sevdiklerinizle paylaşabilirsiniz
