@@ -29,6 +29,8 @@ Masal Atölyesi, yapay zekanın büyülü dokunuşuyla kendi masallarınızı ol
 * İnteraktif Deneyimleri Sevenler
 
 ## Sprint 1
+* **Sprint içinde tamamlanması tahmin edilen puan:** 50
+* **Puan tamamlama mantığı:** Proje boyunca 350 puanlık backlog belirlendi.İlk sprintte yeterli sayıda toplantı yapamadığımızdan ilk sprintin 50 puanlık değerlendirilmesine karar verildi.
 
 ## Tasarımlar
 
